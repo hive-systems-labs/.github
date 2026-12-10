@@ -13,7 +13,7 @@
 
 ## What we build
 
-| | |
+| Area | What it covers |
 |---|---|
 | **Document intelligence** | OCR and the Claude API read invoices, delivery notes and forms; rules check every field before it reaches your ERP. |
 | **Workflow automation** | Webhooks, queues and integrations that keep running when a provider fails, with retries, replay and an audit trail. |
