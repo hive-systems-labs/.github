@@ -27,13 +27,6 @@
 - **[three-way-match](https://github.com/hive-systems-labs/three-way-match)**: reconcile purchase orders, delivery notes and supplier invoices. What is safe to pay, what to dispute, and a draft note to the supplier. [Live demo](https://hive-systems-labs.github.io/three-way-match/)
 - **[relay-guard](https://github.com/hive-systems-labs/relay-guard)**: a durable webhook inbox with HMAC verification, idempotency, retries and recovery, plus an interactive incident demo. [Live demo](https://hive-systems-labs.github.io/relay-guard/)
 
-### AI and developer tooling
-
-- **[claude-issue-runner-plugin](https://github.com/hive-systems-labs/claude-issue-runner-plugin)**: turns an idea into GitHub issues, then plans, builds, reviews and merges them with parallel coding agents.
-- **[ccprofile](https://github.com/hive-systems-labs/ccprofile)**: load only the Claude Code skills, plugins and MCP servers each task needs.
-- **[chrome-bridge](https://github.com/hive-systems-labs/chrome-bridge)**: drive your real, logged-in Chrome from Python scripts.
-- **[linkedin-networking-cli](https://github.com/hive-systems-labs/linkedin-networking-cli)**: outreach campaigns from the terminal, with rate limits and analytics.
-
 ## How we work
 
 1. **Audit**: we map one process end to end and measure where the time goes.
