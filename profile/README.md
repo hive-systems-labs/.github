@@ -5,7 +5,8 @@
   <p>
     <a href="https://hivesystemslabs.com">Website</a> ·
     <a href="https://www.upwork.com/agencies/2123521549214440221/">Upwork</a> ·
-    <a href="https://contra.com/hive_systems_labs">Contra</a>
+    <a href="https://contra.com/hive_systems_labs">Contra</a> ·
+    <a href="https://hivesystemslabs.com/#contacto">Contact</a>
   </p>
 </div>
 
@@ -25,6 +26,9 @@
 
 - **[review-desk](https://github.com/hive-systems-labs/review-desk)**: check extracted invoice data before it reaches your ERP. Tax ID, IBAN, totals and duplicate checks, a human review step and a run log. [Live demo](https://hive-systems-labs.github.io/review-desk/)
 - **[three-way-match](https://github.com/hive-systems-labs/three-way-match)**: reconcile purchase orders, delivery notes and supplier invoices. What is safe to pay, what to dispute, and a draft note to the supplier. [Live demo](https://hive-systems-labs.github.io/three-way-match/)
+
+### Integrations
+
 - **[relay-guard](https://github.com/hive-systems-labs/relay-guard)**: a durable webhook inbox with HMAC verification, idempotency, retries and recovery, plus an interactive incident demo. [Live demo](https://hive-systems-labs.github.io/relay-guard/)
 
 ## How we work
