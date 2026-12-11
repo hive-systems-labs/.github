@@ -24,6 +24,7 @@
 
 ### Finance operations
 
+- **[invoice-reader](https://github.com/hive-systems-labs/invoice-reader)**: read an invoice PDF or a scanned page in the browser and extract supplier, tax ID, dates, IBAN, lines and totals, each checked before anyone trusts it. [Live demo](https://hive-systems-labs.github.io/invoice-reader/)
 - **[review-desk](https://github.com/hive-systems-labs/review-desk)**: check extracted invoice data before it reaches your ERP. Tax ID, IBAN, totals and duplicate checks, a human review step and a run log. [Live demo](https://hive-systems-labs.github.io/review-desk/)
 - **[three-way-match](https://github.com/hive-systems-labs/three-way-match)**: reconcile purchase orders, delivery notes and supplier invoices. What is safe to pay, what to dispute, and a draft note to the supplier. [Live demo](https://hive-systems-labs.github.io/three-way-match/)
 
